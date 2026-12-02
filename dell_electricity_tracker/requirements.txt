@@ -1,0 +1,5 @@
+streamlit>=1.37
+pandas>=2.0
+plotly>=5.18
+psutil>=5.9
+pytest>=7.0

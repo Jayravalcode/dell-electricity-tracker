@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Personal data - your real electricity history and private settings stay on this laptop
+dell_electricity_tracker/config/local_settings.py
+dell_electricity_tracker/data/*
+!dell_electricity_tracker/data/.gitkeep
+dell_electricity_tracker/logs/*
+!dell_electricity_tracker/logs/.gitkeep
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
