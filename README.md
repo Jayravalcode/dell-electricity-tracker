@@ -1,0 +1,1 @@
+# dell-electricity-tracker
